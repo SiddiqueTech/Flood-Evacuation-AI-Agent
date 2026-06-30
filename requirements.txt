@@ -1,0 +1,10 @@
+anthropic
+osmnx
+networkx
+folium
+streamlit
+twilio
+requests
+pandas
+schedule
+python-dotenv
