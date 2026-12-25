@@ -117,7 +117,7 @@ Flood-Evacuation-AI-Agent/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Flood-Evacuation-AI-Agent.git
+git clone https://github.com/SiddiqueTech/Flood-Evacuation-AI-Agent.git
 ```
 
 ### Navigate to Project
